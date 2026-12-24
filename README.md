@@ -6,11 +6,7 @@ In the archive: [1980-1989/870155 - CKNM-FM - R1000 RADIO CONSOLE](https://wardb
 
 Photos, scans, PDFs and drawings are here with their notes (`.md`: date, origin and the text read from each page).
 
-## 2 files
-
-<a href="1987%20-%20870155%20-%20Binder%20spine%20-%20CKNM-FM%20-%20R1000%20RADIO%20CONSOLE%20%2801%29.jpg"><img src="1987%20-%20870155%20-%20Binder%20spine%20-%20CKNM-FM%20-%20R1000%20RADIO%20CONSOLE%20%2801%29.jpg" width="420" alt="1987 - 870155 - Binder spine - CKNM-FM - R1000 RADIO CONSOLE (01).jpg"></a>
-
-[1987 - 870155 - Binder spine - CKNM-FM - R1000 RADIO CONSOLE (01).jpg](1987%20-%20870155%20-%20Binder%20spine%20-%20CKNM-FM%20-%20R1000%20RADIO%20CONSOLE%20%2801%29.jpg) · [notes](1987%20-%20870155%20-%20Binder%20spine%20-%20CKNM-FM%20-%20R1000%20RADIO%20CONSOLE%20%2801%29.jpg.md)
+## 1 files
 
 <a href="1987%20-%20870155%20-%20Binder%20spine%20-%20CKNM-FM%20-%20R1000%20RADIO%20CONSOLE%20%2802%29.jpg"><img src="1987%20-%20870155%20-%20Binder%20spine%20-%20CKNM-FM%20-%20R1000%20RADIO%20CONSOLE%20%2802%29.jpg" width="420" alt="1987 - 870155 - Binder spine - CKNM-FM - R1000 RADIO CONSOLE (02).jpg"></a>
 
